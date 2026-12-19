@@ -1,0 +1,2 @@
+- [ ] Finish Soma's responsive BMI calculator, ideal range, adaptive tips, and weekly weight log.
+- [ ] Verify BMI category boundaries, persistence, and mobile interaction.
